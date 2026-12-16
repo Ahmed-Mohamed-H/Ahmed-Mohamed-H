@@ -1,10 +1,8 @@
 <div align="center">
-  <img src="./banner.gif" alt="Backend Terminal Animation" width="260" />
-
-  <h1>Hey there 👋 I'm Ahmed Mohamed Hussein</h1>
+  <h1>Hey there 👋 I'm Ahmed Mohamed/h1>
 
   <a href="https://github.com/Ahmed-Mohamed-H">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=900&height=42&lines=%24+dotnet+run+%7C+.NET+10+Backend+%26+Clean+Architecture;%E2%9C%93+SQL+Server+%26+EF+Core+%7C+RowVersion+%26+Idempotency;GET+%2Fwms+200+OK+%7C+k6+Verified+(5.08M+Requests);OpenTelemetry+%26+Seq+%7C+CS+%40+SCU+'28+%7C+ITI+.NET+(162h)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=880&height=36&lines=.NET+10+Backend+Engineer+%7C+Clean+Architecture+%26+SQL+Server;Optimistic+Concurrency+(RowVersion)+%26+24h+Idempotency-Key;Verified+with+k6+(5.08M+Requests)+%E2%80%A2+OpenTelemetry+%26+Seq;B.Sc.+CS+%40+Suez+Canal+University+'28+%7C+ITI+.NET+Track+(162h)" alt="Typing SVG" />
   </a>
 
   <p>
@@ -19,6 +17,7 @@
     </a>
   </p>
 </div>
+
 ---
 
 ### About Me
