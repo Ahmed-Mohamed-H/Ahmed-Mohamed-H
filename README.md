@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hey there 👋 I'm Ahmed Mohamed/h1>
+  <h1>Hey there 👋 I'm Ahmed Mohamed</h1>
 
   <a href="https://github.com/Ahmed-Mohamed-H">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=880&height=36&lines=.NET+10+Backend+Engineer+%7C+Clean+Architecture+%26+SQL+Server;Optimistic+Concurrency+(RowVersion)+%26+24h+Idempotency-Key;Verified+with+k6+(5.08M+Requests)+%E2%80%A2+OpenTelemetry+%26+Seq;B.Sc.+CS+%40+Suez+Canal+University+'28+%7C+ITI+.NET+Track+(162h)" alt="Typing SVG" />
